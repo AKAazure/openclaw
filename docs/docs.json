@@ -844,6 +844,7 @@
               {
                 "group": "Guides",
                 "pages": [
+                  "start/codebase-tour",
                   "start/openclaw",
                   "start/wizard-cli-reference",
                   "start/wizard-cli-automation"
